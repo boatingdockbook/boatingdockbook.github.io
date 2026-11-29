@@ -162,6 +162,8 @@ section{padding-block:96px}
 .compare thead th.us{color:var(--brass)}
 .compare td.us{background:var(--brass-soft);font-weight:600}
 .compare tr:last-child td{border-bottom:0}
+/* Phones: less empty space between sections (Hugo, 2026-11-29: a large blank under the hero and before the first feature). */
+@media (max-width:600px){section{padding-block:56px}.hero{padding-bottom:28px}.feat{padding-block:40px}#features .feat:first-child{border-top:0;padding-top:0}}
 @media (max-width:600px){
 .compare{overflow:visible}
 .compare table{min-width:0;display:block}
@@ -248,7 +250,10 @@ footer a{white-space:nowrap}
 .hero .fan .shot img{aspect-ratio:auto;border-radius:30px}
 .fan .f1{left:-40px;top:30px}.fan .f2{right:-50px;top:280px}.fan .f3{left:0;bottom:30px}
 @media (max-width:1100px){.fan .f1{left:-20px}.fan .f2{right:-10px}.fan .f3{left:-20px}}
-@media (max-width:860px){.fan{height:auto;max-width:300px}.fan .back,.fan .float{display:none}.fan .front{position:static;transform:none;width:100%}}
+@media (max-width:860px){.fan{height:500px;max-width:380px}.fan .front{width:225px}.fan .back{width:180px;top:50px}
+.fan .float{font-size:12.5px;padding:8px 11px;border-radius:13px;max-width:205px}.fan .float small{font-size:11px}
+.fan .f1{left:-4px;top:22px}.fan .f2{right:-4px;top:250px}.fan .f3{left:4px;bottom:14px;top:auto}}
+@media (max-width:360px){.fan{height:450px}.fan .front{width:200px}.fan .back{width:160px}}
 
 .strip{background:var(--paper-2);border-bottom:1px solid var(--line)}
 .strip ul{list-style:none;margin:0;padding:18px 0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 18px;font-weight:600;font-size:14px;color:var(--ink-2)}
