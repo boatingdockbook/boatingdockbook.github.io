@@ -162,6 +162,19 @@ section{padding-block:96px}
 .compare thead th.us{color:var(--brass)}
 .compare td.us{background:var(--brass-soft);font-weight:600}
 .compare tr:last-child td{border-bottom:0}
+@media (max-width:600px){
+.compare{overflow:visible}
+.compare table{min-width:0;display:block}
+.compare thead,.compare tbody{display:block}
+.compare thead tr,.compare tbody tr{display:grid;grid-template-columns:1fr 1fr 1fr}
+.compare thead th:first-child{display:none}
+.compare thead th{padding:12px 8px;text-align:center;font-size:10.5px}
+.compare thead th.us{background:var(--brass-soft)}
+.compare tbody tr{border-bottom:1px solid var(--line)}
+.compare tbody tr:last-child{border-bottom:0}
+.compare tbody th{grid-column:1/-1;border:0;padding:14px 14px 4px;font-size:15.5px}
+.compare tbody td{border:0;text-align:center;padding:4px 8px 14px;font-size:13.5px}
+}
 .y{color:var(--go);font-weight:700}.n{color:var(--ink-2)}
 
 /* privacy + beta */
@@ -553,12 +566,14 @@ footer a{white-space:nowrap}
         <thead><tr><th scope="col"></th><th scope="col" class="us">Dockbook</th><th scope="col">Journal papier</th><th scope="col">Plusieurs applications</th></tr></thead>
         <tbody>
           <tr><th scope="row">Sorties enregistrées automatiquement</th><td class="us"><span class="y">✓</span></td><td class="n">—</td><td class="n">Certaines</td></tr>
-          <tr><th scope="row">Météo évaluée selon vos limites</th><td class="us"><span class="y">✓</span></td><td class="n">—</td><td class="n">Rarement</td></tr>
+          <tr><th scope="row">Météo évaluée selon vos limites</th><td class="us"><span class="y">✓</span></td><td class="n">—</td><td class="n">—</td></tr>
           <tr><th scope="row">Alarme de mouillage avec le vent sur la carte</th><td class="us"><span class="y">✓</span></td><td class="n">—</td><td class="n">Encore une application</td></tr>
-          <tr><th scope="row">Niveaux d’eau comparés à l’an dernier (et à la carte sur le lac Champlain)</th><td class="us"><span class="y">✓</span></td><td class="n">—</td><td class="n">—</td></tr>
+          <tr><th scope="row">Niveaux d’eau comparés à l’an dernier (là où ils sont disponibles au Canada et aux É.‑U.)</th><td class="us"><span class="y">✓</span></td><td class="n">—</td><td class="n">—</td></tr>
+          <tr><th scope="row">Les instruments et les batteries lithium de votre bateau sur un seul écran</th><td class="us"><span class="y">✓</span></td><td class="n">—</td><td class="n">Une application par marque</td></tr>
           <tr><th scope="row">Rappels d’entretien selon les heures moteur</th><td class="us"><span class="y">✓</span></td><td class="n">À la main</td><td class="n">Rarement</td></tr>
-          <tr><th scope="row">Liste de l’équipement de sécurité exigé pour votre bateau (Canada, É.-U.)</th><td class="us"><span class="y">✓</span></td><td class="n">À la main</td><td class="n">—</td></tr>
-          <tr><th scope="row">Coût réel à l’heure et par saison</th><td class="us"><span class="y">✓</span></td><td class="n">—</td><td class="n">Un chiffrier</td></tr>
+          <tr><th scope="row">Liste de l’équipement de sécurité exigé pour votre bateau (Canada, É.‑U.)</th><td class="us"><span class="y">✓</span></td><td class="n">À la main</td><td class="n">—</td></tr>
+          <tr><th scope="row">Coût réel à l’heure et par saison</th><td class="us"><span class="y">✓</span></td><td class="n">Un chiffrier</td><td class="n">Rarement</td></tr>
+          <tr><th scope="row">Bilan et album souvenir de la saison (PDF)</th><td class="us"><span class="y">✓</span></td><td class="n">À la main</td><td class="n">—</td></tr>
           <tr><th scope="row">Tout au même endroit, sur iPhone et iPad</th><td class="us"><span class="y">✓</span></td><td class="n">—</td><td class="n">—</td></tr>
         </tbody>
       </table>

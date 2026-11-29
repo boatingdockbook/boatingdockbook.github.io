@@ -162,6 +162,19 @@ section{padding-block:96px}
 .compare thead th.us{color:var(--brass)}
 .compare td.us{background:var(--brass-soft);font-weight:600}
 .compare tr:last-child td{border-bottom:0}
+@media (max-width:600px){
+.compare{overflow:visible}
+.compare table{min-width:0;display:block}
+.compare thead,.compare tbody{display:block}
+.compare thead tr,.compare tbody tr{display:grid;grid-template-columns:1fr 1fr 1fr}
+.compare thead th:first-child{display:none}
+.compare thead th{padding:12px 8px;text-align:center;font-size:10.5px}
+.compare thead th.us{background:var(--brass-soft)}
+.compare tbody tr{border-bottom:1px solid var(--line)}
+.compare tbody tr:last-child{border-bottom:0}
+.compare tbody th{grid-column:1/-1;border:0;padding:14px 14px 4px;font-size:15.5px}
+.compare tbody td{border:0;text-align:center;padding:4px 8px 14px;font-size:13.5px}
+}
 .y{color:var(--go);font-weight:700}.n{color:var(--ink-2)}
 
 /* privacy + beta */
@@ -553,12 +566,14 @@ footer a{white-space:nowrap}
         <thead><tr><th scope="col"></th><th scope="col" class="us">Dockbook</th><th scope="col">Bitácora en papel</th><th scope="col">Varias apps</th></tr></thead>
         <tbody>
           <tr><th scope="row">Salidas grabadas automáticamente</th><td class="us"><span class="y">✓</span></td><td class="n">—</td><td class="n">Algunas</td></tr>
-          <tr><th scope="row">El tiempo según tus límites</th><td class="us"><span class="y">✓</span></td><td class="n">—</td><td class="n">Rara vez</td></tr>
+          <tr><th scope="row">El tiempo según tus límites</th><td class="us"><span class="y">✓</span></td><td class="n">—</td><td class="n">—</td></tr>
           <tr><th scope="row">Alarma de fondeo con el viento en el mapa</th><td class="us"><span class="y">✓</span></td><td class="n">—</td><td class="n">Otra app más</td></tr>
-          <tr><th scope="row">Niveles del agua frente al año pasado (y a la carta en el lago Champlain)</th><td class="us"><span class="y">✓</span></td><td class="n">—</td><td class="n">—</td></tr>
+          <tr><th scope="row">Niveles del agua frente al año pasado (donde estén disponibles en Canadá y EE. UU.)</th><td class="us"><span class="y">✓</span></td><td class="n">—</td><td class="n">—</td></tr>
+          <tr><th scope="row">Los instrumentos y las baterías de litio de tu barco en una sola pantalla</th><td class="us"><span class="y">✓</span></td><td class="n">—</td><td class="n">Una app por marca</td></tr>
           <tr><th scope="row">Recordatorios de mantenimiento por horas de motor</th><td class="us"><span class="y">✓</span></td><td class="n">A mano</td><td class="n">Rara vez</td></tr>
           <tr><th scope="row">Lista del equipo de seguridad obligatorio para tu barco (Canadá, EE. UU.)</th><td class="us"><span class="y">✓</span></td><td class="n">A mano</td><td class="n">—</td></tr>
-          <tr><th scope="row">El costo real por hora y por temporada</th><td class="us"><span class="y">✓</span></td><td class="n">—</td><td class="n">Una hoja de cálculo</td></tr>
+          <tr><th scope="row">El costo real por hora y por temporada</th><td class="us"><span class="y">✓</span></td><td class="n">Una hoja de cálculo</td><td class="n">Rara vez</td></tr>
+          <tr><th scope="row">Resumen y álbum de la temporada (PDF)</th><td class="us"><span class="y">✓</span></td><td class="n">A mano</td><td class="n">—</td></tr>
           <tr><th scope="row">Todo en un mismo lugar, en iPhone y iPad</th><td class="us"><span class="y">✓</span></td><td class="n">—</td><td class="n">—</td></tr>
         </tbody>
       </table>

@@ -154,6 +154,19 @@ section{padding-block:96px}
 .compare thead th.us{color:var(--brass)}
 .compare td.us{background:var(--brass-soft);font-weight:600}
 .compare tr:last-child td{border-bottom:0}
+@media (max-width:600px){
+.compare{overflow:visible}
+.compare table{min-width:0;display:block}
+.compare thead,.compare tbody{display:block}
+.compare thead tr,.compare tbody tr{display:grid;grid-template-columns:1fr 1fr 1fr}
+.compare thead th:first-child{display:none}
+.compare thead th{padding:12px 8px;text-align:center;font-size:10.5px}
+.compare thead th.us{background:var(--brass-soft)}
+.compare tbody tr{border-bottom:1px solid var(--line)}
+.compare tbody tr:last-child{border-bottom:0}
+.compare tbody th{grid-column:1/-1;border:0;padding:14px 14px 4px;font-size:15.5px}
+.compare tbody td{border:0;text-align:center;padding:4px 8px 14px;font-size:13.5px}
+}
 .y{color:var(--go);font-weight:700}.n{color:var(--ink-2)}
 
 /* privacy + beta */
@@ -545,12 +558,14 @@ footer a{white-space:nowrap}
         <thead><tr><th scope="col"></th><th scope="col" class="us">Dockbook</th><th scope="col">Paper logbook</th><th scope="col">Separate apps</th></tr></thead>
         <tbody>
           <tr><th scope="row">Automatic trip recording</th><td class="us"><span class="y">✓</span></td><td class="n">—</td><td class="n">Some</td></tr>
-          <tr><th scope="row">Weather rated against your limits</th><td class="us"><span class="y">✓</span></td><td class="n">—</td><td class="n">Rarely</td></tr>
+          <tr><th scope="row">Weather rated against your limits</th><td class="us"><span class="y">✓</span></td><td class="n">—</td><td class="n">—</td></tr>
           <tr><th scope="row">Anchor alarm with the wind on the map</th><td class="us"><span class="y">✓</span></td><td class="n">—</td><td class="n">One more app</td></tr>
-          <tr><th scope="row">Water levels against last year (and the chart on Lake Champlain)</th><td class="us"><span class="y">✓</span></td><td class="n">—</td><td class="n">—</td></tr>
+          <tr><th scope="row">Water levels against last year (where available in Canada and the U.S.)</th><td class="us"><span class="y">✓</span></td><td class="n">—</td><td class="n">—</td></tr>
+          <tr><th scope="row">Your boat’s instruments and lithium batteries on one screen</th><td class="us"><span class="y">✓</span></td><td class="n">—</td><td class="n">One app per brand</td></tr>
           <tr><th scope="row">Maintenance reminders by engine hours</th><td class="us"><span class="y">✓</span></td><td class="n">By hand</td><td class="n">Rarely</td></tr>
           <tr><th scope="row">Required safety gear listed for your boat (Canada, U.S.)</th><td class="us"><span class="y">✓</span></td><td class="n">By hand</td><td class="n">—</td></tr>
-          <tr><th scope="row">True cost per hour and per season</th><td class="us"><span class="y">✓</span></td><td class="n">—</td><td class="n">A spreadsheet</td></tr>
+          <tr><th scope="row">True cost per hour and per season</th><td class="us"><span class="y">✓</span></td><td class="n">A spreadsheet</td><td class="n">Rarely</td></tr>
+          <tr><th scope="row">Season summary and memory book (PDF)</th><td class="us"><span class="y">✓</span></td><td class="n">By hand</td><td class="n">—</td></tr>
           <tr><th scope="row">Everything in one place, on iPhone and iPad</th><td class="us"><span class="y">✓</span></td><td class="n">—</td><td class="n">—</td></tr>
         </tbody>
       </table>
