@@ -302,6 +302,12 @@ footer a{white-space:nowrap}
 .sail .c{background:var(--night-2);border:1px solid #1D3A5C;border-radius:20px;padding:24px;display:grid;gap:8px;align-content:start}
 .sail .c h3{color:#fff;font-size:23px}.sail .c p{color:var(--on-night-2);font-size:15.5px}
 .sail .g.g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sail-split{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:40px;align-items:center;margin-top:36px}
+.sail-split .g{margin-top:0}
+.sail-split .g.g4{grid-template-columns:1fr}
+.sail .sail-shot{width:min(320px,100%);border-radius:40px}
+.sail .sail-shot img{border-radius:32px}
+@media (max-width:860px){.sail-split{grid-template-columns:1fr}.sail .sail-shot{margin-top:8px}}
 .sail-lede{color:var(--on-night-2);max-width:60ch;font-size:17px;line-height:1.5;margin-top:14px}
 @media (max-width:860px){.sail .g,.sail .g.g4{grid-template-columns:1fr}}
 
@@ -506,11 +512,14 @@ footer a{white-space:nowrap}
     <p class="eyebrow" style="color:#D4AE5C">Sailors too</p>
     <h2 id="sail-h" style="margin-top:12px">Built for the wind, not just the engine.</h2>
     <p class="sail-lede">Plan under sail or on the motor, log which one you used, and let the app learn how your boat really sails.</p>
+    <div class="sail-split">
     <div class="g g4">
       <div class="c"><h3>Sail or Motor, planned honestly</h3><p>Your time under sail with the tacks counted, the legs you’ll motor and why (too light, to windward, head seas), and the fuel you’ll likely burn. The fuel check still counts motoring all the way.</p></div>
       <div class="c"><h3>Point of sail on every leg</h3><p>Beam reach, close-hauled or a long beat: see it on your route, with the good sailing hours and the gusts that matter.</p></div>
       <div class="c"><h3>Learns your boat</h3><p>After a few sailing trips, times use your boat’s own speeds, not estimates.</p></div>
       <div class="c"><h3>Sails, Motor-sail, Motor</h3><p>Switch as you go, by Siri or the lock screen (“Sails up”, “Motor on”). Forgot? The app asks on the water, or set how it was sailed afterwards. Time under sail and engine hours come out right.</p></div>
+    </div>
+    <div class="shot sail-shot"><img loading="lazy" src="images/shot-sail-route.jpg" alt="Plan a route under Sail: each leg labelled Great sail, Downwind or Light wind on the map, the time sailing, the fuel likely burned, the arrival, and how the route sails leaving at 12:00"></div>
     </div>
   </div>
 </section>

@@ -310,6 +310,12 @@ footer a{white-space:nowrap}
 .sail .c{background:var(--night-2);border:1px solid #1D3A5C;border-radius:20px;padding:24px;display:grid;gap:8px;align-content:start}
 .sail .c h3{color:#fff;font-size:23px}.sail .c p{color:var(--on-night-2);font-size:15.5px}
 .sail .g.g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sail-split{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:40px;align-items:center;margin-top:36px}
+.sail-split .g{margin-top:0}
+.sail-split .g.g4{grid-template-columns:1fr}
+.sail .sail-shot{width:min(320px,100%);border-radius:40px}
+.sail .sail-shot img{border-radius:32px}
+@media (max-width:860px){.sail-split{grid-template-columns:1fr}.sail .sail-shot{margin-top:8px}}
 .sail-lede{color:var(--on-night-2);max-width:60ch;font-size:17px;line-height:1.5;margin-top:14px}
 @media (max-width:860px){.sail .g,.sail .g.g4{grid-template-columns:1fr}}
 
@@ -514,11 +520,14 @@ footer a{white-space:nowrap}
     <p class="eyebrow" style="color:#D4AE5C">Anche per i velisti</p>
     <h2 id="sail-h" style="margin-top:12px">Fatta per il vento, non solo per il motore.</h2>
     <p class="sail-lede">Pianifica a vela o a motore, annota quale hai usato e lascia che l’app impari come va davvero la tua barca.</p>
+    <div class="sail-split">
     <div class="g g4">
       <div class="c"><h3>Vela o motore, pianificati senza abbellimenti</h3><p>Il tempo a vela con le virate comprese, i tratti che farai a motore e perché (vento troppo debole, controvento, mare di prua), e il carburante che probabilmente consumerai. Il controllo del carburante, invece, conta sempre tutto il percorso a motore.</p></div>
       <div class="c"><h3>L’andatura, tratto per tratto</h3><p>Al traverso, di bolina stretta o in un lungo bordeggio: lo vedi sulla rotta, con le ore di buona vela e le raffiche che pesano.</p></div>
       <div class="c"><h3>Impara a conoscere la tua barca</h3><p>Dopo qualche uscita a vela, i tempi usano le velocità della tua barca, non delle stime.</p></div>
       <div class="c"><h3>Vele, Vela + motore, Motore</h3><p>Cambia strada facendo, con Siri o dalla schermata di blocco (“Vele su”, “Motore”). Dimenticato? L’app te lo chiede in acqua, oppure indica dopo come hai navigato. Tempo a vela e ore motore tornano giusti.</p></div>
+    </div>
+    <div class="shot sail-shot"><img loading="lazy" src="/images/shot-sail-route.jpg" alt="Pianifica una rotta a vela: ogni tratto indicato sulla mappa come Bella vela, In poppa o Vento debole, il tempo a vela, il carburante che probabilmente consumerai, l’arrivo e come si naviga partendo alle 12:00"></div>
     </div>
   </div>
 </section>

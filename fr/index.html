@@ -310,6 +310,12 @@ footer a{white-space:nowrap}
 .sail .c{background:var(--night-2);border:1px solid #1D3A5C;border-radius:20px;padding:24px;display:grid;gap:8px;align-content:start}
 .sail .c h3{color:#fff;font-size:23px}.sail .c p{color:var(--on-night-2);font-size:15.5px}
 .sail .g.g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sail-split{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:40px;align-items:center;margin-top:36px}
+.sail-split .g{margin-top:0}
+.sail-split .g.g4{grid-template-columns:1fr}
+.sail .sail-shot{width:min(320px,100%);border-radius:40px}
+.sail .sail-shot img{border-radius:32px}
+@media (max-width:860px){.sail-split{grid-template-columns:1fr}.sail .sail-shot{margin-top:8px}}
 .sail-lede{color:var(--on-night-2);max-width:60ch;font-size:17px;line-height:1.5;margin-top:14px}
 @media (max-width:860px){.sail .g,.sail .g.g4{grid-template-columns:1fr}}
 
@@ -514,11 +520,14 @@ footer a{white-space:nowrap}
     <p class="eyebrow" style="color:#D4AE5C">La voile aussi</p>
     <h2 id="sail-h" style="margin-top:12px">Pensée pour le vent, pas seulement pour le moteur.</h2>
     <p class="sail-lede">Planifiez à la voile ou au moteur, notez lequel vous avez utilisé, et laissez l’application apprendre comment votre bateau navigue vraiment.</p>
+    <div class="sail-split">
     <div class="g g4">
       <div class="c"><h3>Voile ou moteur, planifiés sans enjoliver</h3><p>Votre temps à la voile, virements de bord compris, les segments que vous ferez au moteur et pourquoi (vent trop faible, contre le vent, mer de face), et le carburant que vous brûlerez probablement. Le contrôle du carburant, lui, compte toujours tout le trajet au moteur.</p></div>
       <div class="c"><h3>L’allure, segment par segment</h3><p>Vent de travers, près serré ou long louvoyage : vous le voyez sur votre trajet, avec les belles heures de voile et les rafales qui comptent.</p></div>
       <div class="c"><h3>Il apprend à connaître votre bateau</h3><p>Après quelques sorties à la voile, les temps reposent sur les vitesses de votre bateau, pas sur des estimations.</p></div>
       <div class="c"><h3>Voiles, Voile + moteur, Moteur</h3><p>Changez en cours de route, avec Siri ou depuis l’écran verrouillé (« Voiles hissées », « Moteur »). Un oubli ? L’application vous le demande sur l’eau, ou indiquez après coup comment vous avez navigué. Le temps à la voile et les heures moteur tombent juste.</p></div>
+    </div>
+    <div class="shot sail-shot"><img loading="lazy" src="/images/shot-sail-route.jpg" alt="Planifier un trajet à la voile : chaque segment étiqueté Belle voile, Vent arrière ou Vent faible sur la carte, le temps à la voile, le carburant probablement brûlé, l’arrivée, et l’allure du trajet en partant à 12 h"></div>
     </div>
   </div>
 </section>
