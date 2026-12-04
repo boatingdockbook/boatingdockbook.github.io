@@ -309,7 +309,9 @@ footer a{white-space:nowrap}
 .sail .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:36px}
 .sail .c{background:var(--night-2);border:1px solid #1D3A5C;border-radius:20px;padding:24px;display:grid;gap:8px;align-content:start}
 .sail .c h3{color:#fff;font-size:23px}.sail .c p{color:var(--on-night-2);font-size:15.5px}
-@media (max-width:860px){.sail .g{grid-template-columns:1fr}}
+.sail .g.g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sail-lede{color:var(--on-night-2);max-width:60ch;font-size:17px;line-height:1.5;margin-top:14px}
+@media (max-width:860px){.sail .g,.sail .g.g4{grid-template-columns:1fr}}
 
 /* story */
 .story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--paper-2);border:1px solid var(--line);border-radius:28px;overflow:hidden}
@@ -511,10 +513,12 @@ footer a{white-space:nowrap}
   <div class="wrap">
     <p class="eyebrow" style="color:#D4AE5C">También para la vela</p>
     <h2 id="sail-h" style="margin-top:12px">Pensada para el viento, no solo para el motor.</h2>
-    <div class="g">
-      <div class="c"><h3>Tu rumbo respecto al viento, tramo a tramo</h3><p>Al través, de ceñida o en un largo bordeo: lo ves en tu ruta antes de salir.</p></div>
-      <div class="c"><h3>«Buena vela»</h3><p>Dockbook te señala las horas en que el viento está en el mejor rango de tu barco.</p></div>
-      <div class="c"><h3>Rachas que cuentan</h3><p>En un velero, el viento racheado por encima de tu rango de vela pinta la hora de amarillo, y el viento fuerte nunca se suaviza porque el agua esté en calma.</p></div>
+    <p class="sail-lede">Planifica a vela o a motor, anota cuál usaste y deja que la app aprenda cómo navega de verdad tu barco.</p>
+    <div class="g g4">
+      <div class="c"><h3>Vela o motor, planificados sin adornos</h3><p>Tu tiempo a vela con las viradas incluidas, los tramos que harás a motor y por qué (viento muy flojo, contra el viento, mar de proa), y el combustible que probablemente gastarás. El control de combustible, en cambio, sigue contando todo el trayecto a motor.</p></div>
+      <div class="c"><h3>Tu rumbo respecto al viento, tramo a tramo</h3><p>Al través, de ceñida o en un largo bordeo: lo ves en tu ruta, con las horas de buena vela y las rachas que cuentan.</p></div>
+      <div class="c"><h3>Aprende a conocer tu barco</h3><p>Tras unas cuantas salidas a vela, los tiempos usan las velocidades de tu barco, no estimaciones.</p></div>
+      <div class="c"><h3>Velas, Vela + motor, Motor</h3><p>Cambia sobre la marcha, con Siri o desde la pantalla bloqueada («Velas arriba», «Motor»). ¿Se te olvidó? La app te lo pregunta en el agua, o indica después cómo navegaste. El tiempo a vela y las horas de motor cuadran.</p></div>
     </div>
   </div>
 </section>
@@ -551,7 +555,7 @@ footer a{white-space:nowrap}
       <div><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><h4>Pantalla bloqueada y widgets</h4><p>La grabación de la salida y la vigilancia del ancla en directo en la pantalla bloqueada y en la Dynamic Island, y un widget de pantalla de inicio con el próximo mantenimiento pendiente.</p></div>
       <div><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></span><h4>Importar y exportar</h4><p>Recorridos, rutas y waypoints GPX, hojas de cálculo (CSV), un barco completo desde el PDF de otra app y copias de seguridad completas (protegidas con contraseña, si quieres).</p></div>
       <div><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><h4>Face ID</h4><p>Tu bitácora, tus documentos y tus costos, lejos de miradas ajenas en un iPad compartido.</p></div>
-      <div><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H8l-4 4z"/></svg></span><h4>Siri y Atajos</h4><p>«Empieza una salida en Dockbook» con Siri o el botón de acción, y «Velas arriba» o «Motor en marcha» sin abrir la app.</p></div>
+      <div><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H8l-4 4z"/></svg></span><h4>Siri y Atajos</h4><p>«Empieza una salida en Dockbook» con Siri o el botón de acción, y «Velas arriba» o «Motor» sin abrir la app.</p></div>
       <div><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7l9-4 9 4-9 4zM3 7v10l9 4 9-4V7M12 11v10"/></svg></span><h4>Piezas de repuesto</h4><p>Los repuestos a bordo, con un mínimo que conservar: cuando quedan pocos, pasan a la lista de compras.</p></div>
       <div><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .9-3 2.1 0 2.9 6 1.5 6 4.4 0 1.2-1.3 2-3 2-1.4 0-2.6-.6-3-1.6M12 6v12"/></svg></span><h4>Pagado en el extranjero</h4><p>Gastos en cualquier moneda, convertidos al tipo de cambio oficial del día.</p></div>
       <div><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></span><h4>Cuatro idiomas</h4><p>Inglés, francés, italiano y español, con las unidades que prefieras.</p></div>

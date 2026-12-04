@@ -309,7 +309,9 @@ footer a{white-space:nowrap}
 .sail .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:36px}
 .sail .c{background:var(--night-2);border:1px solid #1D3A5C;border-radius:20px;padding:24px;display:grid;gap:8px;align-content:start}
 .sail .c h3{color:#fff;font-size:23px}.sail .c p{color:var(--on-night-2);font-size:15.5px}
-@media (max-width:860px){.sail .g{grid-template-columns:1fr}}
+.sail .g.g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sail-lede{color:var(--on-night-2);max-width:60ch;font-size:17px;line-height:1.5;margin-top:14px}
+@media (max-width:860px){.sail .g,.sail .g.g4{grid-template-columns:1fr}}
 
 /* story */
 .story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--paper-2);border:1px solid var(--line);border-radius:28px;overflow:hidden}
@@ -511,10 +513,12 @@ footer a{white-space:nowrap}
   <div class="wrap">
     <p class="eyebrow" style="color:#D4AE5C">La voile aussi</p>
     <h2 id="sail-h" style="margin-top:12px">Pensée pour le vent, pas seulement pour le moteur.</h2>
-    <div class="g">
-      <div class="c"><h3>L’allure, segment par segment</h3><p>Vent de travers, près serré ou long louvoyage : vous le voyez sur votre trajet avant même de partir.</p></div>
-      <div class="c"><h3>« Bonne voile »</h3><p>Dockbook vous signale les heures où le vent souffle pile dans la plage idéale de votre bateau.</p></div>
-      <div class="c"><h3>Les rafales, ça compte</h3><p>Pour un voilier, un vent en rafales au-dessus de votre plage de voile fait passer l’heure au jaune, et un vent fort n’est jamais minimisé parce que l’eau est calme.</p></div>
+    <p class="sail-lede">Planifiez à la voile ou au moteur, notez lequel vous avez utilisé, et laissez l’application apprendre comment votre bateau navigue vraiment.</p>
+    <div class="g g4">
+      <div class="c"><h3>Voile ou moteur, planifiés sans enjoliver</h3><p>Votre temps à la voile, virements de bord compris, les segments que vous ferez au moteur et pourquoi (vent trop faible, contre le vent, mer de face), et le carburant que vous brûlerez probablement. Le contrôle du carburant, lui, compte toujours tout le trajet au moteur.</p></div>
+      <div class="c"><h3>L’allure, segment par segment</h3><p>Vent de travers, près serré ou long louvoyage : vous le voyez sur votre trajet, avec les belles heures de voile et les rafales qui comptent.</p></div>
+      <div class="c"><h3>Il apprend à connaître votre bateau</h3><p>Après quelques sorties à la voile, les temps reposent sur les vitesses de votre bateau, pas sur des estimations.</p></div>
+      <div class="c"><h3>Voiles, Voile + moteur, Moteur</h3><p>Changez en cours de route, avec Siri ou depuis l’écran verrouillé (« Voiles hissées », « Moteur »). Un oubli ? L’application vous le demande sur l’eau, ou indiquez après coup comment vous avez navigué. Le temps à la voile et les heures moteur tombent juste.</p></div>
     </div>
   </div>
 </section>
@@ -551,7 +555,7 @@ footer a{white-space:nowrap}
       <div><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><h4>Écran verrouillé et widgets</h4><p>L’enregistrement des sorties et la surveillance de l’ancre en direct sur l’écran verrouillé et dans la Dynamic Island, et un widget d’écran d’accueil avec le prochain entretien à faire.</p></div>
       <div><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></span><h4>Importer et exporter</h4><p>Tracés, trajets et points de passage GPX, chiffriers (CSV), un bateau complet à partir du PDF d’une autre application, et sauvegardes complètes (protégées par mot de passe si vous le souhaitez).</p></div>
       <div><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><h4>Face ID</h4><p>Votre journal, vos documents et vos dépenses restent privés, même sur l’iPad de la famille.</p></div>
-      <div><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H8l-4 4z"/></svg></span><h4>Siri et Raccourcis</h4><p>« Démarre une sortie dans Dockbook » avec Siri ou le bouton Action, et « Voiles hissées » ou « Moteur en marche » sans ouvrir l’application.</p></div>
+      <div><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H8l-4 4z"/></svg></span><h4>Siri et Raccourcis</h4><p>« Démarre une sortie dans Dockbook » avec Siri ou le bouton Action, et « Voiles hissées » ou « Moteur » sans ouvrir l’application.</p></div>
       <div><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7l9-4 9 4-9 4zM3 7v10l9 4 9-4V7M12 11v10"/></svg></span><h4>Pièces de rechange</h4><p>Les pièces de rechange à bord, avec un minimum à garder : quand il en reste peu, elles s’ajoutent à la liste d’achats.</p></div>
       <div><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .9-3 2.1 0 2.9 6 1.5 6 4.4 0 1.2-1.3 2-3 2-1.4 0-2.6-.6-3-1.6M12 6v12"/></svg></span><h4>Payé à l’étranger</h4><p>Des dépenses dans n’importe quelle devise, converties au taux officiel du jour.</p></div>
       <div><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></span><h4>Quatre langues</h4><p>Anglais, français, italien et espagnol, avec les unités de votre choix.</p></div>

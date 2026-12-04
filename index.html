@@ -309,7 +309,9 @@ footer a{white-space:nowrap}
 .sail .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:36px}
 .sail .c{background:var(--night-2);border:1px solid #1D3A5C;border-radius:20px;padding:24px;display:grid;gap:8px;align-content:start}
 .sail .c h3{color:#fff;font-size:23px}.sail .c p{color:var(--on-night-2);font-size:15.5px}
-@media (max-width:860px){.sail .g{grid-template-columns:1fr}}
+.sail .g.g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+.sail-lede{color:var(--on-night-2);max-width:60ch;font-size:17px;line-height:1.5;margin-top:14px}
+@media (max-width:860px){.sail .g,.sail .g.g4{grid-template-columns:1fr}}
 
 /* story */
 .story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--paper-2);border:1px solid var(--line);border-radius:28px;overflow:hidden}
@@ -511,10 +513,12 @@ footer a{white-space:nowrap}
   <div class="wrap">
     <p class="eyebrow" style="color:#D4AE5C">Sailors too</p>
     <h2 id="sail-h" style="margin-top:12px">Built for the wind, not just the engine.</h2>
-    <div class="g">
-      <div class="c"><h3>Point of sail on every leg</h3><p>Beam reach, close-hauled or a long beat: see it on your route before you go.</p></div>
-      <div class="c"><h3>“Good sailing”</h3><p>The hours when the wind sits in your boat’s best range, flagged for you.</p></div>
-      <div class="c"><h3>Gusts that matter</h3><p>For sailboats, gusty wind above your sailing range turns the hour yellow, and strong wind is never softened for calm water.</p></div>
+    <p class="sail-lede">Plan under sail or on the motor, log which one you used, and let the app learn how your boat really sails.</p>
+    <div class="g g4">
+      <div class="c"><h3>Sail or Motor, planned honestly</h3><p>Your time under sail with the tacks counted, the legs you’ll motor and why (too light, to windward, head seas), and the fuel you’ll likely burn. The fuel check still counts motoring all the way.</p></div>
+      <div class="c"><h3>Point of sail on every leg</h3><p>Beam reach, close-hauled or a long beat: see it on your route, with the good sailing hours and the gusts that matter.</p></div>
+      <div class="c"><h3>Learns your boat</h3><p>After a few sailing trips, times use your boat’s own speeds, not estimates.</p></div>
+      <div class="c"><h3>Sails, Motor-sail, Motor</h3><p>Switch as you go, by Siri or the lock screen (“Sails up”, “Motor on”). Forgot? The app asks on the water, or set how it was sailed afterwards. Time under sail and engine hours come out right.</p></div>
     </div>
   </div>
 </section>
@@ -551,7 +555,7 @@ footer a{white-space:nowrap}
       <div><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><h4>Lock Screen and widgets</h4><p>Trip recording and the anchor watch live on the Lock Screen and in the Dynamic Island, and a Home Screen widget with the next service due.</p></div>
       <div><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></span><h4>Import and export</h4><p>GPX tracks, routes and waypoints, spreadsheets (CSV), a whole boat from another app’s PDF, and full backups (password-protected if you like).</p></div>
       <div><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><h4>Face ID</h4><p>Keep your logbook, papers and costs private on a shared iPad.</p></div>
-      <div><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H8l-4 4z"/></svg></span><h4>Siri and Shortcuts</h4><p>“Start a trip in Dockbook” with Siri or the Action button, and “Sails up” or “Engine on” without opening the app.</p></div>
+      <div><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H8l-4 4z"/></svg></span><h4>Siri and Shortcuts</h4><p>“Start a trip in Dockbook” with Siri or the Action button, and “Sails up” or “Motor on” without opening the app.</p></div>
       <div><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7l9-4 9 4-9 4zM3 7v10l9 4 9-4V7M12 11v10"/></svg></span><h4>Spare parts</h4><p>Spares aboard with a minimum to keep: running low puts them on the shopping list.</p></div>
       <div><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .9-3 2.1 0 2.9 6 1.5 6 4.4 0 1.2-1.3 2-3 2-1.4 0-2.6-.6-3-1.6M12 6v12"/></svg></span><h4>Paid abroad</h4><p>Expenses in any currency, converted at the day’s official rate.</p></div>
       <div><span class="ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg></span><h4>Four languages</h4><p>English, French, Italian and Spanish, with your choice of units.</p></div>
